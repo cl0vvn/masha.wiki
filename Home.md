@@ -4,5 +4,6 @@
 
 # **[Индекс микрофона](https://github.com/cl0vvn/masha/wiki/Индекс-микрофона)**
 
+# **[Установка](https://github.com/cl0vvn/masha/wiki/Установка)**
 
 
